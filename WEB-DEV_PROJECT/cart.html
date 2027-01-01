@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — Crimson Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">CRIM<span>SON</span></a>
+      <nav class="nav-links">
+        <a href="products.html">New In</a>
+        <a href="products.html">Twisted Formals</a>
+        <a href="products.html">Oversized Shirts</a>
+        <a href="products.html">Trousers</a>
+        <a href="products.html">Sale</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#">Login</a>
+        <a href="cart.html" class="cart-btn">Cart <span class="cart-count">2</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>YOUR CART</h1>
+      <p>2 items — almost yours.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cart-layout">
+
+      <div>
+        <div class="cart-item">
+          <div class="thumb"><img src="images/product-burgundy-cropped-blazer.jpg" alt="Midnight cropped blazer" loading="lazy"></div>
+          <div>
+            <h4>Midnight Cropped Blazer</h4>
+            <div class="meta">Size: M · Twisted Formals</div>
+            <div class="qty">
+              <button>−</button> 1 <button>+</button>
+            </div>
+            <a href="#" class="remove">Remove</a>
+          </div>
+          <div class="price">₹3,499</div>
+        </div>
+
+        <div class="cart-item">
+          <div class="thumb"><img src="images/product-ivory-oversized-shirt.jpg" alt="Off-duty oversized shirt" loading="lazy"></div>
+          <div>
+            <h4>Off-Duty Oversized Shirt</h4>
+            <div class="meta">Size: L · Oversized Shirts</div>
+            <div class="qty">
+              <button>−</button> 1 <button>+</button>
+            </div>
+            <a href="#" class="remove">Remove</a>
+          </div>
+          <div class="price">₹1,499</div>
+        </div>
+      </div>
+
+      <aside class="summary">
+        <h3>ORDER SUMMARY</h3>
+        <div class="summary-row"><span>Subtotal</span><span>₹4,998</span></div>
+        <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+        <div class="summary-row"><span>Discount</span><span>−₹0</span></div>
+        <div class="summary-row total"><span>Total</span><span>₹4,998</span></div>
+        <a href="#" class="btn btn-primary">Checkout</a>
+        <a href="products.html" class="continue">← Continue Shopping</a>
+      </aside>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none; padding-top:0;">
+        © 2025 Crimson Store. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
